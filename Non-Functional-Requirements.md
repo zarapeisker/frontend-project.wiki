@@ -12,3 +12,8 @@
 24"  
 
 **Note from developer:** [Screenfly](http://quirktools.com/screenfly/) recommended for testing. 
+
+# Browsers
+## Chrome
+## Firefox
+## Safari
