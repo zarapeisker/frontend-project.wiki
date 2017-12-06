@@ -15,5 +15,8 @@
 
 # Browsers
 ## Chrome
+current version
 ## Firefox
+current version
 ## Safari
+current version
