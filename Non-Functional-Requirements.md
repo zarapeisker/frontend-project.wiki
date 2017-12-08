@@ -24,5 +24,5 @@ current version
 # Definition of Done 
 Passes testing per user story acceptance criteria  
 Tested for responsiveness  
-Cross-browser tested
+Cross-browser tested  
 Able to show story in user demo  
